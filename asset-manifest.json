@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/krishnacharitha02/webpro-cw6.git/static/css/main.275ce865.css",
+    "main.js": "/krishnacharitha02/webpro-cw6.git/static/js/main.af605375.js",
+    "index.html": "/krishnacharitha02/webpro-cw6.git/index.html",
+    "main.275ce865.css.map": "/krishnacharitha02/webpro-cw6.git/static/css/main.275ce865.css.map",
+    "main.af605375.js.map": "/krishnacharitha02/webpro-cw6.git/static/js/main.af605375.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.275ce865.css",
+    "static/js/main.af605375.js"
+  ]
+}
