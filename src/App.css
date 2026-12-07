@@ -1,5 +1,6 @@
 .App {
   text-align: center;
+  padding: 35px;
 }
 
 .App-logo {
@@ -35,4 +36,58 @@
   to {
     transform: rotate(360deg);
   }
+}
+
+body{
+  background-color: #f7f3ed;
+  font-family: 'Roboto', sans-serif;
+}
+h1{
+  color: #333;
+  font-size: 2.5rem;
+  margin-bottom: 30px;
+}
+
+.counter{
+  background-color: white;
+  width: 300px;
+  padding: 20px;
+  border-radius: 10px;
+  margin: 20px auto;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+.counter p{
+  font-size: 1.5rem;
+  margin: 10px;
+}
+
+button{
+  background-color: #044253;
+  border: none;
+  color: white;
+  padding: 10px 20px;
+  margin: 5px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+button:hover{
+  background-color: #4e6f83;
+}
+input{
+  padding: 10px;
+  width: 170px;
+  margin: 20px;
+  border-radius: 9px;
+  border: 1px solid #ccc;
+}
+ul{
+  list-style-type: none;
+  padding: 0;
+}
+li{
+  background-color: white;
+  width: 250px;
+  margin: 10px auto;
+  padding: 10px;
+  border-radius: 9px;
 }
