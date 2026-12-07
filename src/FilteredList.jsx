@@ -7,8 +7,8 @@ class FilteredList extends Component {
         super(props);
         this.state = {
             search: "",
-            type: "All"  // Add this line
-};
+            type: "All"  
+        };
     }
 
     onSearch = (e) => {
